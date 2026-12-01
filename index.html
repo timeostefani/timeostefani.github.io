@@ -585,7 +585,7 @@ footer.foot a:hover{color:var(--paper)}
   const btns=document.querySelectorAll('[data-set]');
   function setLang(l){
     root.dataset.l=l; root.lang=l;
-    document.title=l==='fr'?'Timéo Stefani — Portfolio':'Timéo Stefani — Portfolio';
+    document.title=l==='fr'?'Timéo Stefani | Portfolio':'Timéo Stefani | Portfolio';
     btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===l)));
     try{localStorage.setItem('ts-lang',l)}catch(e){}
   }
